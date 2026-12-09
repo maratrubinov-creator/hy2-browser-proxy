@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="status" class="status"></div>
+
+    <label>Профиль
+      <select id="profile"></select>
+    </label>
+    <button id="toggle" type="button"></button>
+
+    <label>Режим
+      <select id="mode">
+        <option value="all">Весь трафик браузера</option>
+        <option value="rules">По правилам</option>
+      </select>
+    </label>
+    <a href="#" id="opts">Правила и настройки…</a>
+
+    <details>
+      <summary>Добавить профиль</summary>
+      <textarea id="link" rows="3" placeholder="hysteria2://… или vless://…"></textarea>
+      <div class="row">
+        <button id="add" type="button">Добавить</button>
+        <button id="remove" type="button">Удалить выбранный</button>
+      </div>
+    </details>
+
+    <div id="error" class="error"></div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

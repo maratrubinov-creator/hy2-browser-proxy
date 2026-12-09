@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Hy2 Proxy — настройки</title>
+    <style>
+      body { max-width: 640px; margin: 24px auto; font: 14px system-ui, sans-serif; }
+      textarea { width: 100%; font: 13px ui-monospace, monospace; box-sizing: border-box; }
+      label { display: block; margin: 12px 0; }
+      .error { color: #b00020; } .ok { color: #1b7a2e; }
+    </style>
+  </head>
+  <body>
+    <h1>Правила маршрутизации</h1>
+    <p>Работают в режиме «По правилам». Одна строка — одно правило, первое совпавшее побеждает.
+       Адреса локальной сети всегда идут напрямую.</p>
+    <textarea id="rules" rows="12" placeholder="proxy example.com&#10;direct *.corp.example"></textarea>
+
+    <label>Если ни одно правило не подошло:
+      <select id="fallback">
+        <option value="direct">напрямую</option>
+        <option value="proxy">через прокси</option>
+      </select>
+    </label>
+    <label>
+      <input type="checkbox" id="failClosed" />
+      Блокировать трафик, если прокси включён, но ядро не работает (защита от утечек)
+    </label>
+
+    <button id="save" type="button">Сохранить</button>
+    <span id="msg"></span>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

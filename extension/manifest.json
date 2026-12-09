@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Hy2 Browser Proxy",
+  "version": "0.1.0",
+  "description": "Прокси только для браузера: Hysteria2 и VLESS через локальное ядро sing-box, профили и правила по сайтам.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hy2-browser@example.org",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": ["proxy", "nativeMessaging", "storage", "<all_urls>"],
+  "background": { "page": "background.html" },
+  "browser_action": {
+    "default_title": "Hy2 Proxy",
+    "default_popup": "popup/popup.html"
+  },
+  "options_ui": { "page": "options/options.html", "open_in_tab": true }
+}

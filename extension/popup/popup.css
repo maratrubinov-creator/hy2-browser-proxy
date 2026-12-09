@@ -1,0 +1,12 @@
+body { width: 320px; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; display: flex; flex-direction: column; gap: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; }
+select, textarea, button { font: inherit; padding: 6px; box-sizing: border-box; width: 100%; }
+button { cursor: pointer; }
+.row { display: flex; gap: 6px; margin-top: 6px; }
+.status { font-weight: 600; padding: 6px 8px; border-radius: 4px; background: #eee; }
+.status.running { background: #d7f5dd; }
+.status.error { background: #fbdcdc; }
+.status.starting { background: #fff1c2; }
+.error { color: #b00020; word-break: break-word; }
+.error:empty { display: none; }
+summary { cursor: pointer; }
